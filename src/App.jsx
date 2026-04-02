@@ -6,6 +6,7 @@ import SignupPage    from './pages/SignupPage'
 import DashboardPage from './pages/DashboardPage'
 import StudentsPage  from './pages/StudentsPage'
 import UsersPage     from './pages/UsersPage'
+import ScraperPage   from './pages/ScraperPage'
 import NotFoundPage  from './pages/NotFoundPage'
 
 function PrivateRoute({ children }) {
@@ -49,6 +50,7 @@ export default function App() {
           <Route index             element={<Navigate to="/dashboard" replace />} />
           <Route path="/dashboard" element={<DashboardPage />} />
           <Route path="/students"  element={<StudentsPage  />} />
+          <Route path="/scraper"   element={<ScraperPage   />} />
           <Route path="/users"     element={<AdminRoute><UsersPage /></AdminRoute>} />
         </Route>
 

@@ -2,7 +2,7 @@ import { Outlet, NavLink, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import {
   LayoutDashboard, Users, GraduationCap, LogOut,
-  Shield, ChevronRight, Menu, X
+  Shield, ChevronRight, Menu, X, Camera
 } from 'lucide-react'
 import { useState } from 'react'
 import toast from 'react-hot-toast'
@@ -10,6 +10,7 @@ import toast from 'react-hot-toast'
 const NAV = [
   { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
   { to: '/students',  icon: GraduationCap,   label: 'Students'  },
+  { to: '/scraper',   icon: Camera,          label: 'Scraper'   },
 ]
 const ADMIN_NAV = [
   { to: '/users', icon: Users, label: 'All Users' },

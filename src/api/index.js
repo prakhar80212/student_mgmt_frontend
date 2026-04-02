@@ -62,3 +62,7 @@ export const studentsAPI = {
 export const usersAPI = {
   list: () => api.get('/users/'),
 }
+
+export const scraperAPI = {
+  screenshot: (url) => api.post('/scraper/screenshot', { url }),
+}
